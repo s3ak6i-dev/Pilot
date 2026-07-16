@@ -10,14 +10,14 @@
   <!-- Open Graph / WhatsApp / LinkedIn previews -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Pilot — an AI fluency cohort">
-  <meta property="og:description" content="Go from using AI to building with it. 6 weekends · 12 live sessions · ₹199 · capped at 15 people. Starts July 25, 2026.">
+  <meta property="og:description" content="Go from using AI to building with it. 6 weekends · 12 live sessions · ₹199 · capped at 15 people. Starts August 1, 2026.">
   <meta property="og:url" content="https://s3ak6i-dev.github.io/Pilot/">
   <meta property="og:image" content="https://s3ak6i-dev.github.io/Pilot/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Pilot — an AI fluency cohort">
-  <meta name="twitter:description" content="Go from using AI to building with it. 6 weekends · ₹199 · capped at 15 people. Starts July 25, 2026.">
+  <meta name="twitter:description" content="Go from using AI to building with it. 6 weekends · ₹199 · capped at 15 people. Starts August 1, 2026.">
   <meta name="twitter:image" content="https://s3ak6i-dev.github.io/Pilot/assets/og-image.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -601,6 +601,38 @@
       margin-bottom: 0.3rem;
     }
     .day-block p { color: var(--muted); font-size: 0.95rem; }
+    .day-block ul {
+      list-style: none;
+      margin: 0.55rem 0 0;
+      padding: 0;
+      display: grid;
+      gap: 0.35rem;
+    }
+    .day-block li {
+      position: relative;
+      padding-left: 1.1rem;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+    .day-block li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--accent);
+      font-size: 0.75rem;
+    }
+    .modal-take {
+      margin-top: 0.85rem;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      padding: 0.8rem 1.1rem;
+      font-size: 0.88rem;
+      color: var(--text);
+    }
+    .modal-take strong { color: var(--accent); }
 
     .modal-foot {
       margin-top: 1.25rem;
@@ -729,7 +761,7 @@
 
     <!-- ============ Hero ============ -->
     <header class="hero">
-      <span class="badge">Cohort 01 · Starts July 25, 2026</span>
+      <span class="badge">Cohort 01 · Starts August 1, 2026</span>
       <h1>Go from using AI<br>to <span class="accent">building</span> with it.</h1>
       <p class="lede">Pilot is a 6-weekend AI fluency cohort. Understand what AI tools actually do, build a real automation for your job, and leave with a story worth telling in your next review.</p>
       <div class="hero-actions">
@@ -851,51 +883,51 @@
       <p class="eyebrow">Schedule</p>
       <h2>Six weekends. Tap any week for details.</h2>
       <div class="sched-meta">
-        <span class="chip">starts <b>Sat, July 25, 2026</b></span>
+        <span class="chip">starts <b>Sat, August 1, 2026</b></span>
         <span class="chip"><b>10:00–11:00 AM IST</b>, Sat + Sun</span>
         <span class="chip">every session <b>recorded</b></span>
       </div>
 
       <div class="grid grid-3">
         <button class="card week-card" data-modal="wk1">
-          <span class="wk-label">Weekend 1</span>
+          <span class="wk-label">Weekend 1 · Aug 1–2</span>
           <h3>Foundations</h3>
           <p>What AI actually does, and the core terms — hands-on inside Claude.</p>
           <span class="wk-hint">View both days →</span>
         </button>
         <button class="card week-card" data-modal="wk2">
-          <span class="wk-label">Weekend 2</span>
+          <span class="wk-label">Weekend 2 · Aug 8–9</span>
           <h3>Foundations → Applied</h3>
           <p>Prompting for real work, then your first small Claude Code automation.</p>
           <span class="wk-hint">View both days →</span>
         </button>
         <button class="card week-card" data-modal="wk3">
-          <span class="wk-label">Weekend 3</span>
+          <span class="wk-label">Weekend 3 · Aug 22–23</span>
           <h3>Build</h3>
           <p>Live-build your first working tool, debug it, wire it to a real job task.</p>
           <span class="wk-hint">View both days →</span>
         </button>
         <button class="card week-card" data-modal="wk4">
-          <span class="wk-label">Weekend 4</span>
+          <span class="wk-label">Weekend 4 · Aug 29–30</span>
           <h3>Build</h3>
           <p>Automate a real repetitive task end-to-end, with open build time.</p>
           <span class="wk-hint">View both days →</span>
         </button>
         <button class="card week-card" data-modal="wk5">
-          <span class="wk-label">Weekend 5</span>
+          <span class="wk-label">Weekend 5 · Sep 5–6</span>
           <h3>Judgment</h3>
           <p>Trust vs. verify, and responsible AI use at work.</p>
           <span class="wk-hint">View both days →</span>
         </button>
         <button class="card week-card" data-modal="wk6">
-          <span class="wk-label">Weekend 6</span>
+          <span class="wk-label">Weekend 6 · Sep 12–13</span>
           <h3>Career</h3>
           <p>Position your fluency for reviews and resumes, then demo day.</p>
           <span class="wk-hint">View both days →</span>
         </button>
       </div>
 
-      <div class="notice"><strong>Heads up:</strong> the Aug 15–16 weekend falls on Independence Day weekend. We'll confirm early whether it runs as scheduled or shifts by a week.</div>
+      <div class="notice"><strong>Built-in break:</strong> we take Aug 15–16 off for Independence Day weekend. Use it to rest, catch up on recordings, or polish your build.</div>
     </section>
 
     <!-- ============ Price ============ -->
@@ -971,11 +1003,28 @@
   <dialog id="wk1">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 1 · Jul 25–26</span><h3>Foundations</h3></div>
+        <div><span class="wk-label">Weekend 1 · Aug 1–2</span><h3>Foundations</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>What AI tools and models actually do, and a map of the current landscape.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Core terms learned through hands-on use inside Claude — no slides, just doing.</p></div>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>What AI tools and models actually do.</p>
+        <ul>
+          <li>What's really happening when you type into Claude or ChatGPT</li>
+          <li>A map of the current landscape — which models and tools matter, and for what</li>
+          <li>Capability vs. hype: what today's AI is genuinely good and bad at</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Core terms, learned by doing inside Claude.</p>
+        <ul>
+          <li>Tokens, context windows, system prompts, hallucination — through live exercises, not slides</li>
+          <li>Why the same prompt gives different answers, and what to do about it</li>
+          <li>Setting up your Claude account for the rest of the cohort</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> a working mental model of AI and the vocabulary to talk about it credibly.</div>
       <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
     </div>
   </dialog>
@@ -983,23 +1032,57 @@
   <dialog id="wk2">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 2 · Aug 1–2</span><h3>Foundations → Applied</h3></div>
+        <div><span class="wk-label">Weekend 2 · Aug 8–9</span><h3>Foundations → Applied</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Prompting for real work tasks — yours, not toy examples.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Intro to building: your first small Claude Code automation.</p></div>
-      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>Prompting for real work tasks — yours, not toy examples.</p>
+        <ul>
+          <li>Bring an actual task: an email, a report, an analysis — we work on it live</li>
+          <li>Reusable prompt patterns that survive contact with real work</li>
+          <li>Starting your personal prompt library</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Intro to building: your first Claude Code automation.</p>
+        <ul>
+          <li>Claude Code setup, together, from zero</li>
+          <li>Your first small automation — built and run in-session</li>
+          <li>What "building with AI" actually means for a non-programmer</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> a prompt library seeded from your own job, and your first automation running.</div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded · <strong style="color: var(--accent)">Aug 15–16 is a break week</strong></p>
     </div>
   </dialog>
 
   <dialog id="wk3">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 3 · Aug 8–9</span><h3>Build</h3></div>
+        <div><span class="wk-label">Weekend 3 · Aug 22–23</span><h3>Build</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Live build: your first working tool or automation.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Debugging, plus connecting the tool to a real job task.</p></div>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>Live build: your first working tool.</p>
+        <ul>
+          <li>Pick the project you'll carry through demo day</li>
+          <li>Build a first working version live, together</li>
+          <li>How to describe what you want so Claude Code builds the right thing</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Debugging, and connecting it to your real job.</p>
+        <ul>
+          <li>When it breaks — reading errors without panic</li>
+          <li>Wiring your tool to an actual task in your workflow</li>
+          <li>Iterating: making it better instead of starting over</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> version 1 of your own tool, touching real work.</div>
       <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
     </div>
   </dialog>
@@ -1007,23 +1090,57 @@
   <dialog id="wk4">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 4 · Aug 15–16 *</span><h3>Build</h3></div>
+        <div><span class="wk-label">Weekend 4 · Aug 29–30</span><h3>Build</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Automating a real repetitive task end-to-end.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Open build time with live troubleshooting.</p></div>
-      <p class="modal-foot">* Independence Day weekend — may shift by a week, confirmed early. · 10:00–11:00 AM IST</p>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>Automating a repetitive task end-to-end.</p>
+        <ul>
+          <li>Take one task you do every week and remove yourself from it</li>
+          <li>Chaining steps: input → processing → output, no babysitting</li>
+          <li>Knowing when the automation is "done enough"</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Open build time with live troubleshooting.</p>
+        <ul>
+          <li>Bring whatever's broken — we fix it together</li>
+          <li>Polish for demo day: making your tool presentable</li>
+          <li>One-on-one help in the room, as needed</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> a finished automation you'd actually keep using after the cohort.</div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
     </div>
   </dialog>
 
   <dialog id="wk5">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 5 · Aug 22–23</span><h3>Judgment</h3></div>
+        <div><span class="wk-label">Weekend 5 · Sep 5–6</span><h3>Judgment</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>When to trust AI output vs. when to verify it.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Responsible AI use at work — privacy, IP, disclosure.</p></div>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>When to trust AI output vs. verify it.</p>
+        <ul>
+          <li>Where models fail confidently — and how to spot it</li>
+          <li>A practical verification habit that doesn't slow you down</li>
+          <li>Calibrating: high-stakes vs. low-stakes AI use</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Responsible AI use at work.</p>
+        <ul>
+          <li>Privacy: what never goes into a prompt</li>
+          <li>IP and company data — the lines your employer cares about</li>
+          <li>Disclosure: when and how to say "AI helped with this"</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> a judgment framework that makes you the sensible AI person in the room, not the reckless one.</div>
       <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
     </div>
   </dialog>
@@ -1031,11 +1148,28 @@
   <dialog id="wk6">
     <div class="modal-inner">
       <div class="modal-head">
-        <div><span class="wk-label">Weekend 6 · Aug 29–30</span><h3>Career</h3></div>
+        <div><span class="wk-label">Weekend 6 · Sep 12–13</span><h3>Career</h3></div>
         <button class="modal-close" data-close>✕</button>
       </div>
-      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Positioning your AI fluency for resumes and performance reviews.</p></div>
-      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Final project demo day and wrap-up.</p></div>
+      <div class="day-block">
+        <div class="day-label">Day 1 · Saturday</div>
+        <p>Positioning your AI fluency for resumes and reviews.</p>
+        <ul>
+          <li>Turning your project into resume lines that don't oversell</li>
+          <li>How to talk about AI fluency in a performance review</li>
+          <li>Staying current after the cohort — a sustainable routine</li>
+        </ul>
+      </div>
+      <div class="day-block">
+        <div class="day-label">Day 2 · Sunday</div>
+        <p>Demo day.</p>
+        <ul>
+          <li>Everyone demos their tool — 3–4 minutes each</li>
+          <li>Feedback, certificates, and what Cohort 02 alumni access looks like</li>
+          <li>Wrap-up: your next 90 days with AI</li>
+        </ul>
+      </div>
+      <div class="modal-take"><strong>You leave with:</strong> a demoed project, a certificate backed by real work, and a story ready for your next review.</div>
       <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
     </div>
   </dialog>
@@ -1088,7 +1222,7 @@
       <ol class="reserve-steps">
         <li><span><strong>Message me on WhatsApp</strong> with your name and where you work.</span></li>
         <li><span>I'll share <strong>payment details</strong> — ₹199, one-time.</span></li>
-        <li><span>Your seat is <strong>confirmed</strong> — see you July 25.</span></li>
+        <li><span>Your seat is <strong>confirmed</strong> — see you August 1.</span></li>
       </ol>
       <div class="reserve-actions">
         <a class="btn btn-primary btn-lg" href="https://wa.me/919110325650?text=Hi%20Surya%2C%20I%27d%20like%20to%20reserve%20a%20seat%20in%20the%20Pilot%20cohort." target="_blank" rel="noopener">Reserve on WhatsApp →</a>
