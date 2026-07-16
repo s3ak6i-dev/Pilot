@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pilot — an AI fluency cohort</title>
+  <meta name="description" content="A 6-weekend AI fluency cohort. Go from using AI to building with it — leave with a working automation, a personal AI toolkit, and a story for your next review. ₹199, capped at 15 people.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0C0F'/%3E%3Ctext x='32' y='44' font-family='Segoe UI, sans-serif' font-size='38' font-weight='700' fill='%23E8602C' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+
+  <!-- Open Graph / WhatsApp / LinkedIn previews.
+       NOTE: og:image and og:url must be ABSOLUTE URLs — update the domain after deploying. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pilot — an AI fluency cohort">
+  <meta property="og:description" content="Go from using AI to building with it. 6 weekends · 12 live sessions · ₹199 · capped at 15 people. Starts July 25, 2026.">
+  <meta property="og:url" content="https://YOUR-DOMAIN-HERE/">
+  <meta property="og:image" content="https://YOUR-DOMAIN-HERE/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pilot — an AI fluency cohort">
+  <meta name="twitter:description" content="Go from using AI to building with it. 6 weekends · ₹199 · capped at 15 people. Starts July 25, 2026.">
+  <meta name="twitter:image" content="https://YOUR-DOMAIN-HERE/assets/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0B0C0F;
+      --surface: #121317;
+      --surface-2: #17181D;
+      --surface-3: #1C1D23;
+      --border: #24252C;
+      --border-soft: #1E1F25;
+      --text: #ECECEE;
+      --muted: #9A9BA3;
+      --faint: #64656D;
+      --accent: #E8602C;
+      --accent-soft: rgba(232, 96, 44, 0.12);
+      --accent-border: rgba(232, 96, 44, 0.35);
+      --radius: 14px;
+      --radius-lg: 20px;
+      --sans: "Inter", -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+      --display: "Space Grotesk", "Inter", -apple-system, "Segoe UI", sans-serif;
+      --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 8px 32px rgba(0,0,0,0.35);
+    }
+
+    * { box-sizing: border-box; margin: 0; }
+
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding-bottom: 5rem;
+    }
+
+    ::selection { background: var(--accent); color: #0B0C0F; }
+
+    .wrap {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* ================= Nav ================= */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(11, 12, 15, 0.8);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-soft);
+    }
+    .nav-inner {
+      max-width: 60rem;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    h1, h2, h3, .logo, .price-amount, .stat .big, .num, .wk-label, .eyebrow {
+      font-family: var(--display);
+    }
+
+    .logo {
+      font-weight: 750;
+      font-size: 1.05rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .logo span { color: var(--accent); }
+
+    /* ================= Buttons ================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      padding: 0.6rem 1.25rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { background: #F06E3A; }
+    .btn-ghost {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-ghost:hover { border-color: var(--faint); background: var(--surface); }
+    .btn-lg { padding: 0.8rem 1.7rem; font-size: 1rem; }
+
+    /* ================= Hero ================= */
+    .hero {
+      padding: 5.5rem 0 4rem;
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+    .badge::before {
+      content: "";
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    h1 {
+      font-size: clamp(2.6rem, 7vw, 4rem);
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      font-weight: 800;
+      margin-bottom: 1.1rem;
+    }
+    h1 .accent { color: var(--accent); }
+    .lede {
+      font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+      color: var(--muted);
+      max-width: 36rem;
+      margin: 0 auto 2.2rem;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 0.85rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .hero-meta {
+      display: flex;
+      gap: 0.6rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .chip {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: 999px;
+      padding: 0.35rem 0.9rem;
+    }
+    .chip b { color: var(--text); font-weight: 600; }
+
+    /* ================= Sections ================= */
+    section { padding: 3.25rem 0; }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.6rem;
+    }
+    h2 {
+      font-size: clamp(1.5rem, 3.5vw, 2rem);
+      letter-spacing: -0.02em;
+      font-weight: 750;
+      margin-bottom: 0.75rem;
+    }
+    .section-sub {
+      color: var(--muted);
+      max-width: 40rem;
+      margin-bottom: 2rem;
+    }
+    .section-sub strong, p strong { color: var(--text); font-weight: 650; }
+
+    /* ================= Cards ================= */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      transition: border-color 0.2s ease, transform 0.2s ease, background 0.2s ease;
+    }
+    .grid { display: grid; gap: 1rem; }
+    .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid-2 { grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 52rem) { .grid-3 { grid-template-columns: 1fr; } }
+    @media (max-width: 42rem) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .card h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.5rem;
+    }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+
+    .num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2rem; height: 2rem;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    /* ================= Instructor ================= */
+    .instructor {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 48rem) { .instructor { grid-template-columns: 1fr; } }
+    .stat-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    @media (max-width: 48rem) {
+      .stat-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 34rem) {
+      .stat-grid { grid-template-columns: 1fr; }
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .stat .big {
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+    .stat .small { font-size: 0.83rem; color: var(--muted); line-height: 1.45; }
+
+    .connect-stat {
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+      border-color: var(--accent-border);
+      background: linear-gradient(150deg, var(--accent-soft), var(--surface));
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .connect-stat:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    .connect-stat .big { font-family: var(--display); font-size: 1.35rem; }
+
+    /* Connect modal link rows */
+    .link-list { list-style: none; display: grid; gap: 0.6rem; }
+    .link-list a {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 0.95rem 1.2rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .link-list a:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-1px);
+    }
+    .link-list a .where {
+      font-weight: 400;
+      font-size: 0.83rem;
+      color: var(--faint);
+    }
+    .link-list a .arrow { color: var(--accent); }
+
+    /* ================= Checklist ================= */
+    .check-list { list-style: none; display: grid; gap: 0.75rem; }
+    .check-list li {
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+    .check-list li strong { color: var(--text); font-weight: 650; }
+    .check-list .tick {
+      flex: 0 0 auto;
+      width: 1.35rem; height: 1.35rem;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 800;
+      margin-top: 0.15rem;
+    }
+
+    /* ================= Fit cards ================= */
+    .fit-card ul { list-style: none; display: grid; gap: 0.7rem; margin-top: 1rem; }
+    .fit-card li {
+      display: flex;
+      gap: 0.7rem;
+      align-items: flex-start;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .fit-card .mark {
+      flex: 0 0 auto;
+      font-weight: 800;
+      font-size: 0.85rem;
+      margin-top: 0.2rem;
+    }
+    .fit-yes .mark { color: var(--accent); }
+    .fit-no .mark { color: var(--faint); }
+    .fit-card h3 { display: flex; align-items: center; gap: 0.6rem; }
+
+    /* ================= Schedule ================= */
+    .sched-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.75rem;
+    }
+    .week-card {
+      cursor: pointer;
+      text-align: left;
+      font: inherit;
+      color: inherit;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .week-card:hover {
+      border-color: var(--accent-border);
+      transform: translateY(-2px);
+      background: var(--surface-2);
+    }
+    .week-card .wk-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .week-card h3 { margin-bottom: 0.1rem; }
+    .week-card .wk-hint {
+      margin-top: auto;
+      padding-top: 0.75rem;
+      font-size: 0.82rem;
+      color: var(--faint);
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .week-card:hover .wk-hint { color: var(--accent); }
+
+    .notice {
+      margin-top: 1.5rem;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      padding: 1rem 1.25rem;
+      font-size: 0.93rem;
+      color: var(--text);
+    }
+    .notice strong { color: var(--accent); }
+
+    /* ================= Price ================= */
+    .price-card {
+      background: linear-gradient(150deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius-lg);
+      padding: 2.25rem 2rem;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 2.5rem;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+    @media (max-width: 44rem) { .price-card { grid-template-columns: 1fr; gap: 1.5rem; } }
+    .price-amount {
+      font-size: 4rem;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+      color: var(--accent);
+      line-height: 1;
+    }
+    .price-amount small {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+    .price-includes { list-style: none; display: grid; gap: 0.55rem; }
+    .price-includes li {
+      display: flex;
+      gap: 0.7rem;
+      align-items: baseline;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .price-includes .mark { color: var(--accent); font-weight: 800; font-size: 0.8rem; }
+
+    /* ================= Certificate note ================= */
+    .cert-card { border-radius: var(--radius-lg); padding: 1.75rem; }
+    .cert-card p { color: var(--muted); max-width: 44rem; }
+
+    /* ================= FAQ ================= */
+    .faq { display: grid; gap: 0.75rem; }
+    .faq details {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: border-color 0.2s ease;
+    }
+    .faq details[open] { border-color: var(--accent-border); }
+    .faq summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 1.1rem 1.35rem;
+      font-weight: 650;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+";
+      color: var(--accent);
+      font-size: 1.25rem;
+      font-weight: 500;
+      transition: transform 0.2s ease;
+      flex: 0 0 auto;
+    }
+    .faq details[open] summary::after { transform: rotate(45deg); }
+    .faq .faq-body {
+      padding: 0 1.35rem 1.15rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* ================= CTA footer ================= */
+    .cta {
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .cta h2 { margin-bottom: 0.5rem; }
+    .cta p { color: var(--muted); max-width: 32rem; margin: 0 auto 1.75rem; }
+    .seats-pill {
+      display: inline-block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: 999px;
+      padding: 0.3rem 0.9rem;
+      margin-bottom: 1.25rem;
+    }
+    .foot {
+      text-align: center;
+      color: var(--faint);
+      font-size: 0.82rem;
+      margin-top: 3rem;
+    }
+
+    /* ================= Modals ================= */
+    dialog {
+      margin: auto; /* re-center (the * reset removes the UA's auto margins) */
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 0;
+      max-width: 30rem;
+      width: calc(100vw - 2.5rem);
+      max-height: calc(100vh - 4rem);
+      box-shadow: 0 24px 80px rgba(0,0,0,0.6);
+    }
+    dialog[open] { animation: modal-in 0.18s ease-out; }
+    @keyframes modal-in {
+      from { opacity: 0; transform: translateY(10px) scale(0.98); }
+      to { opacity: 1; transform: none; }
+    }
+    dialog::backdrop {
+      background: rgba(6, 7, 9, 0.72);
+      backdrop-filter: blur(4px);
+    }
+    .modal-inner { padding: 1.75rem; }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.25rem;
+    }
+    .modal-head .wk-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+    .modal-head h3 { font-size: 1.3rem; letter-spacing: -0.01em; }
+    .modal-close {
+      flex: 0 0 auto;
+      font: inherit;
+      width: 2rem; height: 2rem;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 1rem;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .modal-close:hover { color: var(--text); border-color: var(--faint); }
+
+    .day-block {
+      background: var(--surface);
+      border: 1px solid var(--border-soft);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+    }
+    .day-block + .day-block { margin-top: 0.75rem; }
+    .day-block .day-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--faint);
+      margin-bottom: 0.3rem;
+    }
+    .day-block p { color: var(--muted); font-size: 0.95rem; }
+
+    .modal-foot {
+      margin-top: 1.25rem;
+      font-size: 0.83rem;
+      color: var(--faint);
+    }
+
+    /* Reserve modal */
+    .reserve-steps { list-style: none; display: grid; gap: 0.75rem; margin: 1.25rem 0 1.5rem; counter-reset: step; }
+    .reserve-steps li {
+      counter-increment: step;
+      display: flex;
+      gap: 0.85rem;
+      align-items: flex-start;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    .reserve-steps li::before {
+      content: counter(step);
+      flex: 0 0 auto;
+      width: 1.5rem; height: 1.5rem;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0.1rem;
+    }
+    .reserve-steps strong { color: var(--text); }
+
+    .token-note {
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      border-radius: var(--radius);
+      padding: 0.85rem 1.1rem;
+      font-size: 0.9rem;
+      color: var(--text);
+      margin-top: 1rem;
+    }
+    .token-note strong { color: var(--accent); }
+    .reserve-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+    .reserve-actions .btn { width: 100%; justify-content: center; }
+    .reserve-fallback {
+      margin-top: 1rem;
+      text-align: center;
+      font-size: 0.83rem;
+      color: var(--faint);
+    }
+    .reserve-fallback a { color: var(--muted); }
+    .reserve-fallback a:hover { color: var(--accent); }
+
+    /* ================= GIFs ================= */
+    .gif-frame {
+      margin: 0.5rem auto;
+      max-width: 30rem;
+      text-align: center;
+    }
+    .gif-frame img,
+    .gif-frame video {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .gif-frame figcaption {
+      font-size: 0.8rem;
+      color: var(--faint);
+      margin-top: 0.6rem;
+    }
+
+    /* ================= Cursor glow ================= */
+    .glow {
+      position: fixed;
+      top: 0; left: 0;
+      width: 700px; height: 700px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(232, 96, 44, 0.07) 0%, rgba(232, 96, 44, 0.03) 35%, transparent 65%);
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      will-change: transform;
+    }
+
+    /* ================= Scroll reveal ================= */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+      transition-delay: var(--d, 0s);
+    }
+    .reveal.in {
+      opacity: 1;
+      transform: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * { transition: none !important; animation: none !important; }
+      html { scroll-behavior: auto; }
+      .glow { display: none; }
+      .reveal { opacity: 1; transform: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="glow" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="logo" href="#">Pilot<span>.</span></a>
+      <button class="btn btn-primary" data-open-reserve>Reserve a seat</button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <!-- ============ Hero ============ -->
+    <header class="hero">
+      <span class="badge">Cohort 01 · Starts July 25, 2026</span>
+      <h1>Go from using AI<br>to <span class="accent">building</span> with it.</h1>
+      <p class="lede">Pilot is a 6-weekend AI fluency cohort. Understand what AI tools actually do, build a real automation for your job, and leave with a story worth telling in your next review.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary btn-lg" data-open-reserve>Reserve a seat — ₹199</button>
+        <a class="btn btn-ghost btn-lg" href="#schedule">See the schedule</a>
+      </div>
+      <div class="hero-meta">
+        <span class="chip"><b>6</b> weekends</span>
+        <span class="chip"><b>12</b> live sessions</span>
+        <span class="chip"><b>1 hr</b> per session</span>
+        <span class="chip">capped at <b>15</b> people</span>
+        <span class="chip">live <b>+ recorded</b></span>
+      </div>
+    </header>
+
+    <!-- GIF · hero -->
+    <figure class="gif-frame">
+      <video src="assets/hero-typing.mp4" autoplay loop muted playsinline aria-label="Jim Carrey in Bruce Almighty typing at superhuman speed"></video>
+      <figcaption>you, by weekend 3</figcaption>
+    </figure>
+
+    <!-- ============ What this is ============ -->
+    <section>
+      <p class="eyebrow">What this is</p>
+      <h2>Not another "learn AI" course.</h2>
+      <p class="section-sub">Pilot is about <strong>AI fluency</strong> — understanding what AI tools and models actually do, staying current with a landscape that changes every week, and moving from <strong>using</strong> AI to <strong>building</strong> with it. The promise is upskilling and career growth: you walk away with a real tool you built and a clear way to talk about it in your next performance review or on your resume.</p>
+    </section>
+
+    <!-- ============ Instructor ============ -->
+    <section>
+      <p class="eyebrow">Who's teaching</p>
+      <h2>Hey, I'm Surya.</h2>
+      <div class="instructor">
+        <div class="card">
+          <h3>About me, briefly</h3>
+          <p>By day I'm an AI Engineer at Paramount Computer Systems (remote, from Bangalore); on paper I'm still a final-year AI &amp; CS student at Amrita Vishwa Vidyapeetham. I've shipped five live AI products — one of them, a multi-agent memory system, in two days with Claude Code — published three papers, and filed a patent.</p>
+          <p style="margin-top: 0.75rem;">I'm not selling guru energy. I build with these tools every day, and for six weekends I'll show you exactly how.</p>
+        </div>
+        <div class="stat-grid">
+          <div class="stat"><span class="big">5</span><span class="small">live AI products shipped</span></div>
+          <div class="stat"><span class="big">3</span><span class="small">published papers — IEEE ICCCNT-24 (IIT Mandi) ×2, Procedia CS</span></div>
+          <div class="stat"><span class="big">1</span><span class="small">patent filed — multimodal human-computer interaction</span></div>
+          <button class="stat connect-stat" data-modal="connect">
+            <span class="big">Find me →</span>
+            <span class="small">GitHub · LinkedIn · portfolio · WhatsApp</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ What you'll learn ============ -->
+    <section>
+      <p class="eyebrow">Curriculum</p>
+      <h2>Three layers, in order.</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Foundations</h3>
+          <p>What AI tools and models actually do, the current landscape, and the core vocabulary — learned through hands-on use inside Claude, not slides.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Build</h3>
+          <p>Move from prompting to building. Create your first Claude Code automation, debug it, connect it to a real job task, and automate a repetitive task end-to-end.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Judgment &amp; positioning</h3>
+          <p>When to trust AI output versus verify it, responsible use at work — privacy, IP, disclosure — and how to position your fluency for resumes and reviews.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Outcomes ============ -->
+    <section>
+      <p class="eyebrow">Outcomes</p>
+      <h2>What you'll leave with.</h2>
+      <ul class="check-list">
+        <li><span class="tick">✓</span><span><strong>A personal AI toolkit</strong> — reusable prompts and workflows for your actual job</span></li>
+        <li><span class="tick">✓</span><span><strong>One working tool or automation</strong> you built during the cohort</span></li>
+        <li><span class="tick">✓</span><span><strong>A completion certificate</strong> — its value comes from the project behind it, not the document</span></li>
+        <li><span class="tick">✓</span><span><strong>A concrete story</strong> for your next performance review or resume</span></li>
+        <li><span class="tick">✓</span><span><strong>Ongoing community access</strong> to stay current on new tools, models, and trends</span></li>
+      </ul>
+    </section>
+
+    <!-- ============ Fit ============ -->
+    <section>
+      <p class="eyebrow">Fit check</p>
+      <h2>Who this is for — and who it isn't.</h2>
+      <div class="grid grid-2">
+        <div class="card fit-card fit-yes">
+          <h3>A fit if you're</h3>
+          <ul>
+            <li><span class="mark">✓</span>A working professional who wants "builds with AI" on your profile</li>
+            <li><span class="mark">✓</span>Someone who wants AI fluency to show up as visible career growth</li>
+            <li><span class="mark">✓</span>Able to commit 1 hour, both weekend days, for 6 weeks</li>
+          </ul>
+        </div>
+        <div class="card fit-card fit-no">
+          <h3>Not a fit if you want</h3>
+          <ul>
+            <li><span class="mark">✕</span>To become a professional software engineer or ML researcher from scratch</li>
+            <li><span class="mark">✕</span>A job-placement guarantee</li>
+            <li><span class="mark">✕</span>A credential name, not applied skill</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIF · vibe check -->
+    <figure class="gif-frame">
+      <video src="assets/vibe-check.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Leonardo DiCaprio pointing at the screen — that's it, yes, that's it"></video>
+      <figcaption>if the left card felt personal — yes, that's you</figcaption>
+    </figure>
+
+    <!-- ============ Schedule ============ -->
+    <section id="schedule">
+      <p class="eyebrow">Schedule</p>
+      <h2>Six weekends. Tap any week for details.</h2>
+      <div class="sched-meta">
+        <span class="chip">starts <b>Sat, July 25, 2026</b></span>
+        <span class="chip"><b>10:00–11:00 AM IST</b>, Sat + Sun</span>
+        <span class="chip">every session <b>recorded</b></span>
+      </div>
+
+      <div class="grid grid-3">
+        <button class="card week-card" data-modal="wk1">
+          <span class="wk-label">Weekend 1</span>
+          <h3>Foundations</h3>
+          <p>What AI actually does, and the core terms — hands-on inside Claude.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+        <button class="card week-card" data-modal="wk2">
+          <span class="wk-label">Weekend 2</span>
+          <h3>Foundations → Applied</h3>
+          <p>Prompting for real work, then your first small Claude Code automation.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+        <button class="card week-card" data-modal="wk3">
+          <span class="wk-label">Weekend 3</span>
+          <h3>Build</h3>
+          <p>Live-build your first working tool, debug it, wire it to a real job task.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+        <button class="card week-card" data-modal="wk4">
+          <span class="wk-label">Weekend 4</span>
+          <h3>Build</h3>
+          <p>Automate a real repetitive task end-to-end, with open build time.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+        <button class="card week-card" data-modal="wk5">
+          <span class="wk-label">Weekend 5</span>
+          <h3>Judgment</h3>
+          <p>Trust vs. verify, and responsible AI use at work.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+        <button class="card week-card" data-modal="wk6">
+          <span class="wk-label">Weekend 6</span>
+          <h3>Career</h3>
+          <p>Position your fluency for reviews and resumes, then demo day.</p>
+          <span class="wk-hint">View both days →</span>
+        </button>
+      </div>
+
+      <div class="notice"><strong>Heads up:</strong> the Aug 15–16 weekend falls on Independence Day weekend. We'll confirm early whether it runs as scheduled or shifts by a week.</div>
+    </section>
+
+    <!-- ============ Price ============ -->
+    <section>
+      <p class="eyebrow">Price</p>
+      <h2>One flat price. This is the pilot run.</h2>
+      <div class="price-card">
+        <div>
+          <div class="price-amount">₹199<small>one-time · full cohort</small></div>
+        </div>
+        <ul class="price-includes">
+          <li><span class="mark">✓</span>All 12 live sessions across 6 weekends</li>
+          <li><span class="mark">✓</span>Recordings of every session</li>
+          <li><span class="mark">✓</span>A completion certificate</li>
+          <li><span class="mark">✓</span>Ongoing community access after the cohort ends</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Certificate ============ -->
+    <section>
+      <p class="eyebrow">The certificate</p>
+      <div class="card cert-card">
+        <h3>An honest note about the certificate.</h3>
+        <p>This is a <strong>certificate of completion</strong>, not an accredited credential — it doesn't come from a university or certifying body. Its value comes from the working tool you build and the story behind it. The certificate points to real work, and the work is the point.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section>
+      <p class="eyebrow">FAQ</p>
+      <h2>Common questions.</h2>
+      <div class="faq">
+        <details>
+          <summary>Do I need a coding background?</summary>
+          <div class="faq-body">No. You don't need to be a programmer. If you can commit the time and follow along hands-on, you can do this.</div>
+        </details>
+        <details>
+          <summary>What do I need to have?</summary>
+          <div class="faq-body">A laptop and a free Claude account. That's it.</div>
+        </details>
+        <details>
+          <summary>What if I miss a session?</summary>
+          <div class="faq-body">Every session is recorded and shared, so a missed session doesn't break your progress.</div>
+        </details>
+        <details>
+          <summary>What's the refund policy?</summary>
+          <div class="faq-body">Full refund any time before the second session. After that, the cohort is underway and the seat is yours.</div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section>
+      <!-- GIF · demo day -->
+      <figure class="gif-frame" style="margin-bottom: 1.5rem;">
+        <video src="assets/demo-day.mp4" autoplay loop muted playsinline preload="metadata" aria-label="Apollo 13 mission control erupting in celebration"></video>
+        <figcaption>demo day, weekend 6</figcaption>
+      </figure>
+
+      <div class="cta">
+        <span class="seats-pill">Cohort 01 · capped at 15</span>
+        <h2>Ready to build?</h2>
+        <p>Reserve your seat for Cohort 01. One WhatsApp message, a ₹199 commitment token, six weekends — and you leave with something you made.</p>
+        <button class="btn btn-primary btn-lg" data-open-reserve>Reserve a seat</button>
+      </div>
+      <p class="foot">Pilot · Cohort 01 · 2026</p>
+    </section>
+
+  </main>
+
+  <!-- ============ Week modals ============ -->
+  <dialog id="wk1">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 1 · Jul 25–26</span><h3>Foundations</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>What AI tools and models actually do, and a map of the current landscape.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Core terms learned through hands-on use inside Claude — no slides, just doing.</p></div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+    </div>
+  </dialog>
+
+  <dialog id="wk2">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 2 · Aug 1–2</span><h3>Foundations → Applied</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Prompting for real work tasks — yours, not toy examples.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Intro to building: your first small Claude Code automation.</p></div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+    </div>
+  </dialog>
+
+  <dialog id="wk3">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 3 · Aug 8–9</span><h3>Build</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Live build: your first working tool or automation.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Debugging, plus connecting the tool to a real job task.</p></div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+    </div>
+  </dialog>
+
+  <dialog id="wk4">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 4 · Aug 15–16 *</span><h3>Build</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Automating a real repetitive task end-to-end.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Open build time with live troubleshooting.</p></div>
+      <p class="modal-foot">* Independence Day weekend — may shift by a week, confirmed early. · 10:00–11:00 AM IST</p>
+    </div>
+  </dialog>
+
+  <dialog id="wk5">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 5 · Aug 22–23</span><h3>Judgment</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>When to trust AI output vs. when to verify it.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Responsible AI use at work — privacy, IP, disclosure.</p></div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+    </div>
+  </dialog>
+
+  <dialog id="wk6">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Weekend 6 · Aug 29–30</span><h3>Career</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <div class="day-block"><div class="day-label">Day 1 · Saturday</div><p>Positioning your AI fluency for resumes and performance reviews.</p></div>
+      <div class="day-block"><div class="day-label">Day 2 · Sunday</div><p>Final project demo day and wrap-up.</p></div>
+      <p class="modal-foot">10:00–11:00 AM IST · live + recorded</p>
+    </div>
+  </dialog>
+
+  <!-- ============ Connect modal ============ -->
+  <dialog id="connect">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Elsewhere</span><h3>Find me around the internet</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <ul class="link-list">
+        <li>
+          <a href="https://s3ak6i-dev-github-io.vercel.app/" target="_blank" rel="noopener">
+            <span>Portfolio <span class="where">— writing, projects, easter eggs</span></span>
+            <span class="arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/s3ak6i-dev" target="_blank" rel="noopener">
+            <span>GitHub <span class="where">— the code behind the claims</span></span>
+            <span class="arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.linkedin.com/in/surya-kunapuli/" target="_blank" rel="noopener">
+            <span>LinkedIn <span class="where">— the professional trail</span></span>
+            <span class="arrow">→</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/919110325650?text=Hi%20Surya%2C%20found%20you%20through%20the%20Pilot%20page." target="_blank" rel="noopener">
+            <span>WhatsApp <span class="where">— fastest way to reach me</span></span>
+            <span class="arrow">→</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </dialog>
+
+  <!-- ============ Reserve modal ============ -->
+  <dialog id="reserve">
+    <div class="modal-inner">
+      <div class="modal-head">
+        <div><span class="wk-label">Cohort 01 · ₹199</span><h3>Reserve a seat</h3></div>
+        <button class="modal-close" data-close>✕</button>
+      </div>
+      <p style="color: var(--muted); font-size: 0.95rem;">The batch is capped at <strong style="color: var(--accent)">15 people</strong> — small enough that everyone builds.</p>
+      <div class="token-note">The ₹199 isn't the product — it's a small <strong>commitment token</strong>. It keeps the batch to people who'll actually show up.</div>
+      <ol class="reserve-steps">
+        <li><span><strong>Message me on WhatsApp</strong> with your name and where you work.</span></li>
+        <li><span>I'll share <strong>payment details</strong> — ₹199, one-time.</span></li>
+        <li><span>Your seat is <strong>confirmed</strong> — see you July 25.</span></li>
+      </ol>
+      <div class="reserve-actions">
+        <a class="btn btn-primary btn-lg" href="https://wa.me/919110325650?text=Hi%20Surya%2C%20I%27d%20like%20to%20reserve%20a%20seat%20in%20the%20Pilot%20cohort." target="_blank" rel="noopener">Reserve on WhatsApp →</a>
+      </div>
+      <p class="reserve-fallback">Prefer email? <a href="mailto:s3a.k6i@gmail.com?subject=Pilot%20cohort%20—%20reserve%20a%20seat">s3a.k6i@gmail.com</a></p>
+    </div>
+  </dialog>
+
+  <script>
+    // Open week / reserve modals
+    document.querySelectorAll("[data-modal]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.getElementById(btn.dataset.modal).showModal();
+      });
+    });
+    document.querySelectorAll("[data-open-reserve]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        document.getElementById("reserve").showModal();
+      });
+    });
+    // Close buttons + backdrop click
+    document.querySelectorAll("dialog").forEach(function (dlg) {
+      dlg.querySelectorAll("[data-close]").forEach(function (btn) {
+        btn.addEventListener("click", function () { dlg.close(); });
+      });
+      dlg.addEventListener("click", function (e) {
+        if (e.target === dlg) dlg.close();
+      });
+    });
+
+    var motionOK = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // ---- Cursor glow (fine pointers only) ----
+    (function () {
+      var glow = document.querySelector(".glow");
+      if (!glow || !motionOK || !window.matchMedia("(pointer: fine)").matches) return;
+      var tx = 0, ty = 0, x = 0, y = 0, running = false;
+      function loop() {
+        x += (tx - x) * 0.1;
+        y += (ty - y) * 0.1;
+        glow.style.transform = "translate(" + (x - 350) + "px, " + (y - 350) + "px)";
+        requestAnimationFrame(loop);
+      }
+      window.addEventListener("mousemove", function (e) {
+        tx = e.clientX;
+        ty = e.clientY;
+        if (!running) {
+          running = true;
+          x = tx; y = ty;
+          glow.style.opacity = "1";
+          loop();
+        }
+      });
+    })();
+
+    // ---- Scroll reveal ----
+    (function () {
+      if (!motionOK || !("IntersectionObserver" in window)) return;
+
+      // Whole blocks: section contents + gifs
+      document.querySelectorAll("main section, main .gif-frame").forEach(function (el) {
+        el.classList.add("reveal");
+      });
+      // Staggered children inside grids/lists
+      document.querySelectorAll(".grid, .check-list, .stat-grid, .faq").forEach(function (group) {
+        Array.prototype.forEach.call(group.children, function (child, i) {
+          child.classList.add("reveal");
+          child.style.setProperty("--d", (i * 0.07) + "s");
+        });
+      });
+
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in");
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+
+      document.querySelectorAll(".reveal").forEach(function (el) { io.observe(el); });
+
+      // Hero entrance on load
+      var heroKids = document.querySelectorAll(".hero > *");
+      heroKids.forEach(function (el, i) {
+        el.classList.add("reveal");
+        el.style.setProperty("--d", (i * 0.09) + "s");
+      });
+      requestAnimationFrame(function () {
+        requestAnimationFrame(function () {
+          heroKids.forEach(function (el) { el.classList.add("in"); });
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
