@@ -209,6 +209,23 @@
     }
     .section-sub strong, p strong { color: var(--text); font-weight: 650; }
 
+    /* ================= Waving hand ================= */
+    .wave {
+      display: inline-block;
+      transform-origin: 70% 70%; /* pivot at the wrist */
+      animation: wave-hand 2.5s ease-in-out infinite;
+    }
+    @keyframes wave-hand {
+      0%   { transform: rotate(0deg); }
+      10%  { transform: rotate(14deg); }
+      20%  { transform: rotate(-8deg); }
+      30%  { transform: rotate(14deg); }
+      40%  { transform: rotate(-4deg); }
+      50%  { transform: rotate(10deg); }
+      60%  { transform: rotate(0deg); }
+      100% { transform: rotate(0deg); } /* rest, then wave again */
+    }
+
     /* ================= Cards ================= */
     .card {
       background: var(--surface);
@@ -821,7 +838,7 @@
     <!-- ============ Instructor ============ -->
     <section>
       <p class="eyebrow">Who's teaching</p>
-      <h2>Hey, I'm Surya.</h2>
+      <h2>Hey, I'm Surya. <span class="wave" aria-hidden="true">👋</span></h2>
       <div class="instructor">
         <div class="card">
           <h3>About me, briefly</h3>
