@@ -459,6 +459,34 @@
     }
     .price-includes .mark { color: var(--accent); font-weight: 800; font-size: 0.8rem; }
 
+    /* ================= Pilot pricing statement ================= */
+    .pilot-note {
+      margin-top: 2.5rem;
+      padding: 2.25rem 2rem;
+      border-left: 3px solid var(--accent);
+      background: linear-gradient(90deg, rgba(232, 96, 44, 0.07), transparent 60%);
+      border-radius: 0 var(--radius-lg) var(--radius-lg) 0;
+    }
+    .pilot-note .pilot-big {
+      font-family: var(--display);
+      font-size: clamp(1.5rem, 4vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #fff;
+      margin-bottom: 0.85rem;
+    }
+    .pilot-note .pilot-big em {
+      font-style: normal;
+      color: var(--accent);
+    }
+    .pilot-note p:not(.pilot-big) {
+      color: var(--muted);
+      max-width: 40rem;
+      margin-bottom: 0;
+    }
+    .pilot-note p:not(.pilot-big) strong { color: var(--text); }
+
     /* ================= Certificate note ================= */
     .cert-card { border-radius: var(--radius-lg); padding: 1.75rem; }
     .cert-card p { color: var(--muted); max-width: 44rem; }
@@ -946,6 +974,11 @@
         </ul>
       </div>
       <div class="notice"><strong>The only other cost:</strong> one month of Claude Pro (~₹2,000) when the build weeks start — that's the tool we build with, and it's yours to keep using after the cohort. Disclosed here so nothing surprises you later.</div>
+
+      <div class="pilot-note">
+        <p class="pilot-big">This price exists <em>exactly once</em>.</p>
+        <p>Pilot means pilot. The first batch gets the full cohort at a token price — and I get the feedback, the rough edges, and, if I earn them, the testimonials future cohorts will be built on. <strong>Cohort 02 will not be ₹199.</strong></p>
+      </div>
     </section>
 
     <!-- ============ Certificate ============ -->
